@@ -114,6 +114,11 @@ Step 3. Run the following script to test BiLaLoRA:
 python BiLaLoRA_Test.py
 ```
 
+### No-reference Evaluation
+
+For no-reference evaluation of dehazed images, please refer to [Dehaze-NR-Metrics](https://github.com/YanZhang-zy/Dehaze-NR-Metrics).
+It provides Python implementations of FADE, BIQME, and Entropy.
+
 ## :clipboard: Acknowledgments
 We would like to extend our gratitude to the following implementations for their contributions to the development of BiLaLoRA:
 - [DEA-Net](https://github.com/cecret3350/DEA-Net.git) for providing the re-parameterization technique.
